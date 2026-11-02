@@ -1,5 +1,3 @@
-# Game Guide
-
 ## Overview
 
 Fikret is an idle garden game where you buy gardens, grow fruit, and earn money. You use your earnings to purchase more gardens, hire helpers, and unlock upgrades. Eventually, you can ascend to earn permanent bonuses and progress to new farms.
